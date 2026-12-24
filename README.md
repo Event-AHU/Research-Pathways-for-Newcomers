@@ -143,6 +143,9 @@
 [[Github](https://github.com/tum-pbs/pbdl-book)] 
 [[arXiv-PDF](https://arxiv.org/pdf/2109.05237)] 
 
+### 🌊 深度表征学习感知与科学计算 PINNs for Science <西安电子科技大学出版社> 
+总主编 焦李成 https://www.xduph.com/pages/BookDetail.aspx?doi=734dd958-e3ed-41e8-816e-85ac1aed8b76
+
 
 
 
